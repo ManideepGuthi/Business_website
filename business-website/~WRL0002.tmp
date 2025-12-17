@@ -1,0 +1,229 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta charset="utf-8">
+<title>Project Documentation</title>
+<style>
+    body {
+        font-family: 'Calibri', 'Arial', sans-serif;
+        font-size: 11pt;
+        line-height: 1.5;
+    }
+    h1 {
+        font-size: 18pt;
+        color: #2e74b5;
+        font-weight: bold;
+        margin-top: 24pt;
+        margin-bottom: 12pt;
+    }
+    h2 {
+        font-size: 14pt;
+        color: #2e74b5;
+        font-weight: bold;
+        margin-top: 18pt;
+        margin-bottom: 6pt;
+    }
+    h3 {
+        font-size: 12pt;
+        color: #1f4d78;
+        font-weight: bold;
+        margin-top: 12pt;
+        margin-bottom: 3pt;
+    }
+    p {
+        margin-bottom: 10pt;
+    }
+    ul, ol {
+        margin-bottom: 10pt;
+    }
+    li {
+        margin-bottom: 5pt;
+    }
+    .code-block {
+        background-color: #f2f2f2;
+        border: 1px solid #ddd;
+        padding: 10px;
+        font-family: 'Consolas', 'Courier New', monospace;
+        font-size: 10pt;
+        white-space: pre-wrap;
+    }
+    .placeholder-box {
+        border: 1px dashed #999;
+        padding: 20px;
+        text-align: center;
+        background-color: #fafafa;
+        color: #666;
+        margin: 20px 0;
+    }
+</style>
+</head>
+<body>
+
+<h1>My Business Website Project - Manu's Restaurant</h1>
+
+<h2>About This Project</h2>
+<p>This is a website I built for <strong>Manu's Restaurant</strong>. It includes <strong>4</strong> pages and has <strong>responsive design, semantic HTML5 structure, CSS Grid & Flexbox layouts, and interactive JavaScript features</strong>.</p>
+
+<h2>What I Learned</h2>
+<ul>
+    <li><strong>HTML5 Structure</strong>: I learned how to use semantic tags properly (header, nav, main, section, footer).</li>
+    <li><strong>CSS Layouts</strong>: I mastered CSS Grid and Flexbox for different layouts (hero section, menu grid).</li>
+    <li><strong>SASS Organization</strong>: I learned to organize CSS with variables (using CSS Custom Properties) and structured files.</li>
+    <li><strong>JavaScript</strong>: I added interactive features like <strong>mobile menu toggle, smooth scrolling, and intersection observers</strong>.</li>
+    <li><strong>Accessibility</strong>: I made sure the website works for everyone using ARIA labels and keyboard navigation support.</li>
+</ul>
+
+<h2>Challenges & Solutions</h2>
+<ul>
+    <li><strong>Challenge 1</strong>: Making the layout responsive
+        <ul>
+            <li><em>Solution</em>: Used CSS Grid with media queries to adapt the layout from mobile to desktop screens.</li>
+        </ul>
+    </li>
+    <li><strong>Challenge 2</strong>: Implementing an accessible mobile menu
+        <ul>
+            <li><em>Solution</em>: Used JavaScript to toggle classes for visibility and updated aria-expanded attributes for screen readers.</li>
+        </ul>
+    </li>
+</ul>
+
+<h2>How to View This Website</h2>
+<ol>
+    <li>Download the project files.</li>
+    <li>Open <code>index.html</code> in your browser.</li>
+    <li>Or visit the live URL (if deployed).</li>
+</ol>
+
+<h2>Screenshots</h2>
+<p><em>(Include screenshots of your website on desktop and mobile here)</em></p>
+
+<div class="placeholder-box">
+    <h3>Desktop Homepage Screenshot</h3>
+    <p>[Paste your desktop screenshot here]</p>
+</div>
+
+<div class="placeholder-box">
+    <h3>Mobile Menu Screenshot</h3>
+    <p>[Paste your mobile view screenshot here]</p>
+</div>
+
+<br clear=all style='mso-special-character:line-break;page-break-before:always'>
+
+<h1>Quality Standards Checklist</h1>
+
+<h2>Project Overview</h2>
+<p><strong>Manu's Restaurant</strong> is a multi-page business website designed to showcase the restaurant's menu, provide information about the business, and allow customers to get in touch. The goal was to build a fully responsive, accessible, and performant website using modern web technologies.</p>
+
+<h2>Setup Instructions</h2>
+<ol>
+    <li><strong>Clone/Download</strong>: Download the project folder <code>business-website</code> to your local machine.</li>
+    <li><strong>Open</strong>: Navigate to the folder and open <code>index.html</code> in any modern web browser (Chrome, Firefox, Edge, Safari).</li>
+    <li><strong>Explore</strong>: Use the navigation menu to browse Home, About, Menu, and Contact pages.</li>
+</ol>
+
+<h2>Code Structure</h2>
+<p>The project follows a clear file hierarchy:</p>
+<div class="code-block">
+business-website/
+├── css/
+│   ├── main.css        # Base styles and variables
+│   ├── layout.css      # Grid and Flexbox layouts
+│   └── responsive.css  # Media queries for responsiveness
+├── js/
+│   └── main.js         # Interactive logic (Menu, Scroll, Lazy load)
+├── index.html          # Home page
+├── about.html          # About page
+├── services.html       # Menu/Services page
+├── contact.html        # Contact page
+└── README.md           # Project documentation
+</div>
+
+<h2>Component Architecture</h2>
+
+<h3>Site Structure Diagram</h3>
+<p><em>(Flowchart representing the site navigation structure)</em></p>
+<div class="code-block">
+[Home Page]
+   |
+   +--> [About Us]
+   |
+   +--> [Menu / Services]
+   |      |
+   |      +--> [Featured Dishes]
+   |      +--> [Categories]
+   |
+   +--> [Contact Us]
+          |
+          +--> [Contact Form]
+          +--> [Location Info]
+</div>
+
+<h3>Data Flow & Component Hierarchy</h3>
+<p><em>(Diagram representing the frontend architecture)</em></p>
+<div class="code-block">
+Frontend
+   |
+   +-- HTML Structure <---- Header, Hero, Cards, Footer
+   |
+   +-- CSS Styling
+   |     |
+   |     +-- Layout (Grid/Flex)
+   |     +-- Responsiveness
+   |
+   +-- JavaScript Interactivity
+         |
+         +-- Mobile Menu Toggle
+         +-- Smooth Scroll
+         +-- Lazy Loading
+</div>
+
+<h2>Technical Details</h2>
+<ul>
+    <li><strong>HTML5</strong>: Uses semantic elements like header, nav, main, section, article, and footer for better SEO and accessibility.</li>
+    <li><strong>CSS Architecture</strong>:
+        <ul>
+            <li><strong>Variables</strong>: Defined in :root (e.g., --primary-color, --font-family) for consistent theming.</li>
+            <li><strong>Flexbox</strong>: Used for the navigation bar, footer, and alignment of hero content.</li>
+            <li><strong>CSS Grid</strong>: Used for the "Featured Dishes" and "Menu Categories" sections to create responsive card layouts.</li>
+        </ul>
+    </li>
+    <li><strong>JavaScript</strong>:
+        <ul>
+            <li><strong>Event Delegation</strong>: Efficient handling of navigation clicks.</li>
+            <li><strong>Intersection Observer API</strong>: Used for lazy loading images to improve performance.</li>
+            <li><strong>DOM Manipulation</strong>: Toggling .active classes for the mobile menu.</li>
+        </ul>
+    </li>
+    <li><strong>Frameworks</strong>: Bootstrap 5 CDN is included for additional utility support.</li>
+</ul>
+
+<h2>Testing Evidence</h2>
+<ul>
+    <li><strong>Browser Testing</strong>: Verified functionality on Chrome, Firefox, and Edge.</li>
+    <li><strong>Responsiveness</strong>: Tested on multiple viewport sizes:
+        <ul>
+            <li>Mobile (&lt; 768px): Stacked layout, hamburger menu.</li>
+            <li>Tablet (768px - 1024px): Adaptive grids.</li>
+            <li>Desktop (&gt; 1024px): Full multi-column layouts.</li>
+        </ul>
+    </li>
+    <li><strong>Accessibility</strong>:
+        <ul>
+            <li>Validated keyboard navigation (Tab key focus).</li>
+            <li>Checked color contrast ratios.</li>
+            <li>Ensured all images have alt text.</li>
+            <li>Verified ARIA attributes for dynamic elements.</li>
+        </ul>
+    </li>
+</ul>
+
+<h2>Component Architecture Details</h2>
+<ul>
+    <li><strong>Header Component</strong>: Contains Logo and Navigation (Responsive).</li>
+    <li><strong>Hero Component</strong>: Feature image and Call-to-Action (CTA).</li>
+    <li><strong>Card Component</strong>: Used for Dishes, Team Members, and Services.</li>
+    <li><strong>Footer Component</strong>: Social links, Quick links, and Copyright info.</li>
+    <li><strong>Data Flow</strong>: Static HTML content styled by CSS, with JavaScript enhancing interactivity (User Action -> Event Listener -> DOM Update).</li>
+</ul>
+
+</body>
+</html>
